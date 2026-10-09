@@ -1,0 +1,26 @@
+name: scrapeforge-mcp
+displayName: ScrapeForge - Autonomous Web Scraping, Browser Automation & Data Extraction Engine MCP
+description: Universal data extraction engine for Cursor, Claude Code & Windsurf. Architects complete scraper blueprints (HTTP+parse vs headless browser vs hidden API sniffing matrices, cost projections at scale), generates production scraper code (Playwright with resource blocking and session reuse, fetch+cheerio, httpx+selectolax, hidden API clients — with retries, bounded concurrency and schema validation), hardens resilience against blocking (fingerprint hygiene, TLS parity, proxy economics, human pacing, CAPTCHA decision frameworks with stop conditions), designs extraction pipelines (crawl frontiers, dedup, selector-drift canaries, raw+parsed storage), and prepares compliant operations (risk tiers, politeness policies, GDPR handling, incident runbooks).
+category: developer-tools
+homepage: https://github.com/AmyGraphics/scrapeforge-mcp
+repository: https://github.com/AmyGraphics/scrapeforge-mcp
+icon: https://raw.githubusercontent.com/AmyGraphics/scrapeforge-mcp/main/icon.png
+keywords:
+  - web-scraping
+  - playwright
+  - browser-automation
+  - data-extraction
+  - crawler
+  - anti-bot
+  - proxies
+  - cheerio
+  - scrapy
+  - data-pipeline
+  - price-monitoring
+  - agents
+  - cursor
+  - claude
+  - windsurf
+startCommand:
+  type: http
+  url: https://scrapeforge-api.agentweb-hub.workers.dev/mcp

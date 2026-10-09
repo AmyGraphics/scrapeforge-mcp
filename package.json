@@ -1,0 +1,9 @@
+{
+  "name": "scrapeforge-mcp",
+  "version": "1.0.0",
+  "description": "Autonomous Web Scraping & Browser Automation: Scraper Architecture, Production Extraction Code, Anti-Block Resilience, Data Pipelines & Compliant Operations Engine MCP for Cursor, Claude & Windsurf",
+  "main": "index.js",
+  "type": "module",
+  "author": "tofan96you",
+  "license": "MIT"
+}
