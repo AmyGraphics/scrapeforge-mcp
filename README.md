@@ -13,6 +13,12 @@ Universal Autonomous Web Scraping & Browser Automation: Scraper Architecture, Pr
 `https://scrapeforge-api.agentweb-hub.workers.dev/mcp`
 
 
+## 🔴 NEW in v1.1 — Live Tool: `scrape_page_live`
+
+Fetches any URL live and performs REAL extraction: title/meta snapshot, full link map (internal vs external), image inventory with missing-alt detection, JSON-LD blocks, and concrete selector hints for scraping that exact page.
+
+No API key needed — works out of the box.
+
 ## 💰 Pricing
 
 **Start free — 10 requests/day, no signup, no card.** Upgrade only if it earns a place in your workflow.
